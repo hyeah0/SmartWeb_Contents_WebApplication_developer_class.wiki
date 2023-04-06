@@ -1,0 +1,1 @@
+Welcome to the SmartWeb_Contents_WebApplication_developer_class wiki!
